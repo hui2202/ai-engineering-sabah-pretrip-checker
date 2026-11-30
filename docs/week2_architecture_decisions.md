@@ -13,6 +13,7 @@ Version: 1.0
 | Language model service | NFR5; constraint: free LLM tiers only | Paid API; locally hosted open model | Free-tier external model service accessed through a provider-independent interface, with one fixed model for evaluation | Dependency on provider limits and terms, and possible use of submitted data for training (reduced by removing identity numbers before each call) |
 | Handling of copyrighted sources | Constraint: public repository; Lab 2 instruction to place PDFs in `/data/` | Store links only; keep documents private | Include copies with attribution, retrieval dates and a removal-on-request disclaimer (`data/README.md`) | A residual copyright risk is accepted for reproducibility; documents will be removed if the lecturer or a rights holder objects |
 | Future multilingual support | Future extension; RAI4 | Translate the whole answer only | Show the translated answer together with the original English official sentence (planned for a later version) | Longer output, but protects the meaning of official rules, e.g. "recommended" versus "required" |
+| Travel-month suggestion *(added after lecturer feedback)* | FR10 | Language model recommends months from its own knowledge | Rule-based scoring over a seasonality table in the Structured Rule Store (monthly rainfall and rain days, official monsoon period, holidays, closures), each entry linked to its source | Weights are set manually and only three years of rainfall records are available, but suggestions are deterministic and traceable to their sources |
 
 ## Initial Requirements Traceability Matrix
 
@@ -25,3 +26,4 @@ Version: 1.0
 | O3 | FR2 / NFR2 | Requirement Detection | Trip Detail Extraction, Rule Matching | Week 10 comparison with the baseline on 30 scenarios using Rubric 1 |
 | O3 | RAI1 | Fairness Across Traveller Groups | Rule Matching (traveller-category filter) | Recall gap between Malaysian and international scenarios |
 | O3 | NFR1 / NFR5 | Latency and Cost | Language Model Service (two calls), Evaluation Point logs | p90 latency and API usage logs over the evaluation workload |
+| O2 | FR10 | Month Suggestion Consistency | Seasonality table in the Structured Rule Store, month-suggestion scoring | Check of suggestions against the source data for each site |

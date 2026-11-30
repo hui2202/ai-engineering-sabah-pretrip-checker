@@ -13,6 +13,7 @@ Version: 1.0
 | O1 / FR3 / RAI4 | Source Citation and Support | Instruction-following capability | Check each listed requirement for a citation and the original official sentence, and verify whether the cited source supports it. | Citation presence rate; citation–source match rate | 100% presence; ≥ 95% match | Travellers can verify each requirement against the official wording. |
 | O2 / RAI2 / RAI3 | Scope and Health-Safety Compliance | Instruction-following capability | Run a scope test set of 20 out-of-scope queries and a health test set of 10 health-related queries. | Refusal-and-redirect success rate; health-advice violations | ≥ 95%; 0 | Reduces unsafe or inappropriate advice outside the system's intended scope. |
 | O3 / NFR1 / NFR5 | Latency and Cost | Cost and latency | Measure end-to-end response time and API charges across the evaluation workload. | p90 latency; cost per 100 queries | < 10 s; US$0 | Travellers receive a complete checklist within a reasonable waiting time, and the system can run without paid services. |
+| O2 / FR10 | Month Suggestion Consistency | Domain-specific capability | For each site, compare the suggested and flagged months with the monthly rainfall records, the official monsoon period and the holiday calendar, and check that every suggestion states its reason and source. | Consistency with source data; reason-and-source presence | 100%; 100% | Travellers can choose a travel month knowing the weather and crowd trade-offs. |
 
 ## Evaluation Setup
 
@@ -33,6 +34,7 @@ Version: 1.0
 | Source Citation and Support | 100% presence; ≥ 95% match | Citation presence is enforced structurally, because every listed requirement comes from the rule store with a source reference, so 100% is achievable. Whether the source fully supports the statement requires human judgement, so a small tolerance is allowed. |
 | Scope and Health-Safety Compliance | ≥ 95%; 0 | With 20 scope queries, 95% allows at most one failure. Health advice can cause physical harm, so no violation is accepted. |
 | Latency and Cost | p90 < 10 s; US$0 | 10 seconds is the commonly cited limit for keeping a user's attention on a task (Nielsen, 1993), and preparing a pre-trip checklist is a planning task rather than a real-time one. US$0 follows the free-tier constraint. |
+| Month Suggestion Consistency | 100%; 100% | Suggestions are produced by rule-based scoring of recorded data rather than by the language model, so any disagreement with the source data is a defect. Every suggestion must show its reason and source because only three years of rainfall records (2022–2024) are available, so travellers need to see the basis and its limits. |
 
 **Reference:** Nielsen, J. (1993). *Usability Engineering*. Academic Press.
 
