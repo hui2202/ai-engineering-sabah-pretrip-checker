@@ -1,3 +1,10 @@
+<!--
+Source: https://console.groq.com/docs/your-data
+Retrieved: 2026-12-19 (Asia/Kuala_Lumpur), copied via the page's "Copy page" button
+Purpose: evidence E-B4 (provider data handling) for docs/week5_model_selection_decision_record.md
+Content belongs to Groq, Inc.; kept unchanged as a dated snapshot.
+-->
+
 ---
 description: Learn how GroqCloud handles data retention, including standard 30-day retention, Zero Data Retention (ZDR) options, prompt caching, and compliance requirements for prompts and outputs.
 title: Your Data in GroqCloud - GroqDocs
