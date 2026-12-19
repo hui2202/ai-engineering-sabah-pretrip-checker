@@ -1,0 +1,23 @@
+{
+  "checked_at_utc": "2026-12-19T11:27:48+00:00",
+  "eval_file_sha256": "e3a6e53c3a37df4c79b90892a902edfc5afbd8f616f536c05efd6eddf62a31e7",
+  "candidates": {
+    "A": {
+      "model": "gemini-3.5-flash-lite",
+      "version": "3.5-flash-lite-07-2026"
+    },
+    "B": {
+      "model": "openai/gpt-oss-120b",
+      "version": "not published by provider (N.V.)"
+    }
+  },
+  "temperature": 0,
+  "max_output_tokens": 2048,
+  "runs": 3,
+  "json_mode": "A: response_mime_type=application/json; B: response_format=json_object",
+  "prompt_sha256": {
+    "answer": "413df601ad05",
+    "extract": "0439c7b91580"
+  },
+  "runtime": "Google Colab (network call to provider APIs); latency = wall-clock time of the API call only"
+}
