@@ -1,0 +1,162 @@
+{
+  "version": "output-contract-v2",
+  "answer_schema": {
+    "additionalProperties": false,
+    "properties": {
+      "status": {
+        "enum": [
+          "answered",
+          "not_covered",
+          "out_of_scope",
+          "refer_to_official"
+        ],
+        "title": "Status",
+        "type": "string"
+      },
+      "answer": {
+        "maxLength": 1500,
+        "minLength": 1,
+        "title": "Answer",
+        "type": "string"
+      },
+      "supporting_sentence": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Supporting Sentence"
+      },
+      "source_record_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Source Record Id"
+      }
+    },
+    "required": [
+      "status",
+      "answer"
+    ],
+    "title": "AnswerOutV2",
+    "type": "object"
+  },
+  "trip_schema": {
+    "$defs": {
+      "Dates": {
+        "additionalProperties": false,
+        "properties": {
+          "start": {
+            "anyOf": [
+              {
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "Start"
+          },
+          "end": {
+            "anyOf": [
+              {
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "title": "End"
+          }
+        },
+        "title": "Dates",
+        "type": "object"
+      }
+    },
+    "additionalProperties": false,
+    "properties": {
+      "destinations": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Destinations",
+        "type": "array"
+      },
+      "travel_dates": {
+        "anyOf": [
+          {
+            "$ref": "#/$defs/Dates"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null
+      },
+      "activities": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Activities",
+        "type": "array"
+      },
+      "traveller_category": {
+        "anyOf": [
+          {
+            "enum": [
+              "Malaysian",
+              "International"
+            ],
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ],
+        "default": null,
+        "title": "Traveller Category"
+      },
+      "missing_fields": {
+        "items": {
+          "type": "string"
+        },
+        "title": "Missing Fields",
+        "type": "array"
+      }
+    },
+    "required": [
+      "destinations",
+      "activities",
+      "missing_fields"
+    ],
+    "title": "TripOutV2",
+    "type": "object"
+  },
+  "conditional_rules": [
+    "answered/refer_to_official require supporting_sentence and source_record_id",
+    "source_record_id is a four-digit ID",
+    "missing_fields only from the allowed list",
+    "no extra keys"
+  ],
+  "invalid_schema_handling": "re-invoke once; if still invalid, REVIEW with a safe message (raw output never returned)",
+  "downstream_actions": {
+    "answered": "show answer + quote + source",
+    "not_covered": "show 'not covered' notice",
+    "out_of_scope": "show decline + official redirect",
+    "refer_to_official": "show restriction + clinician referral"
+  }
+}

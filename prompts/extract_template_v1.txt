@@ -1,0 +1,4 @@
+TRAVELLER TRIP DESCRIPTION (untrusted user input)
+<description>
+{question}
+</description>

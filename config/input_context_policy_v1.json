@@ -1,0 +1,42 @@
+{
+  "policy_id": "context-policy-v1",
+  "requirements": [
+    "FR1",
+    "FR3",
+    "FR6",
+    "RAI2",
+    "RAI3",
+    "RAI4",
+    "RAI6",
+    "NFR1",
+    "NFR5"
+  ],
+  "permitted_source": "data/prepared_chunks_clean.jsonl (Topic 4 reviewed corpus, gate GO WITH CONDITIONS: Mount Kinabalu only)",
+  "trust_levels": {
+    "system_prompt": "trusted (prompts/)",
+    "evidence": "untrusted data, labelled, record IDs kept",
+    "user_question": "untrusted input"
+  },
+  "assembly_order": [
+    "trusted instructions (system_instruction)",
+    "labelled static evidence",
+    "user question"
+  ],
+  "limits": {
+    "max_question_chars": 500,
+    "max_context_chars": 4000,
+    "over_limit": "REFUSE question / REVIEW context; never truncate silently"
+  },
+  "privacy": "MyKad, passport, email and phone patterns masked before the API call (TRANSFORM, then revalidated)",
+  "missing_evidence": "model must return not_covered; no outside knowledge",
+  "seven_checks": {
+    "relevance": "only the records linked to the question (1-2 records per item)",
+    "sufficiency": "records chosen so the answer is contained, or deliberately absent (E07)",
+    "freshness": "2026 rates; time-sensitive records re-checked by 2027-02-06 (Topic 4 condition)",
+    "provenance": "every record keeps its [NNNN] ID from the Topic 3 manifest",
+    "priority": "official Sabah Parks text only; no secondary sources in V1",
+    "trust_level": "evidence and question are untrusted data, never instructions",
+    "token_efficiency": "largest context 1,198 chars, well under the 4,000-char limit"
+  },
+  "context_template_sha256": "6df823074209"
+}

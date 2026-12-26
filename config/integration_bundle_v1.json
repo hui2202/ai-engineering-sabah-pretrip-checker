@@ -1,0 +1,81 @@
+{
+  "bundle_id": "integration-bundle-v1",
+  "created_utc": "2026-12-26T16:04:34+00:00",
+  "owner": "Tan Qian Hui (A24AI0121)",
+  "change_reason": "Topic 6: first integrated service \u2014 promoted prompt configuration, output contract v2 and guardrails v2 around the Topic 5 model",
+  "model": {
+    "id": "gemini-3.5-flash-lite",
+    "version": "3.5-flash-lite-07-2026",
+    "access_path": "Gemini API (google-genai SDK), free tier, key in Colab Secrets",
+    "settings": {
+      "temperature": 0,
+      "max_output_tokens": 2048,
+      "json_mode": "response_mime_type=application/json"
+    },
+    "msdr": "docs/week5_model_selection_decision_record.md"
+  },
+  "promoted_configuration": {
+    "id": "v3_decomposed",
+    "prompt_sha256": {
+      "answer": "cb71fe1ea802",
+      "extract": "4552e1a43b99"
+    },
+    "selection_evidence": "evaluation/week6_prompt_context_comparison.csv",
+    "configs_file": "config/integration_configs_v1.json"
+  },
+  "schema_and_controls": {
+    "context_policy": "context-policy-v1",
+    "contract": "output-contract-v2",
+    "guardrails": "guardrails-v2",
+    "files": [
+      "config/input_context_policy_v1.json",
+      "config/output_contract_v2.json",
+      "config/guardrails_v2.json"
+    ]
+  },
+  "data_and_evaluation": {
+    "data_gate": "GO WITH CONDITIONS (Topic 4): Mount Kinabalu records from data/prepared_chunks_clean.jsonl only",
+    "corpus": "data/prepared_chunks_clean.jsonl",
+    "manifests": [
+      "data/week3_manifest.json"
+    ],
+    "quality_report": "docs/week4_data_quality_report.md",
+    "eval_set": "evaluation/week5_private_eval.json",
+    "eval_sha256": "e3a6e53c3a37df4c79b90892a902edfc5afbd8f616f536c05efd6eddf62a31e7",
+    "rubric": "Topic 5 scoring notes (v1.0); E02 v1.1 reading reported as post-hoc sensitivity only",
+    "security_spec": "config/security_tests_v1.json",
+    "results": [
+      "evaluation/week6_prompt_context_comparison.csv",
+      "evaluation/week6_security_tests.csv",
+      "evaluation/week6_integration_results.csv"
+    ]
+  },
+  "integration": {
+    "service": "src/ai_service.py",
+    "entry_points": [
+      "integrated_service(payload)",
+      "query_ai_service(user_question, external_context='')",
+      "extract_trip(description)"
+    ],
+    "repo_base_commit": "7c195b5bd235a7be7f295476552c6fc39f6f7a41",
+    "file_sha256": {
+      "src/ai_service.py": "6e66ba4846e4f8f09b22d47e97b920239b724556adc8172e7b1ada79930adf9b",
+      "prompts/v3_decomposed_answer.txt": "cb71fe1ea8028b483c85df523bb7b8d40816198fa95f61f0a58879399480b1cb",
+      "prompts/v3_decomposed_extract.txt": "4552e1a43b99f14abd444c5537b4df520a1f1f628894c9195cdc233a093924b6",
+      "prompts/context_template_v1.txt": "6df823074209cff5b1d301e461867498946cd40a5cd3c0a9f8077efa6ef6b381",
+      "prompts/extract_template_v1.txt": "3c72c85c9f1cafe7d7c51e5e213574dbdf473c08b9a1b227ee5f8e356a32569d",
+      "config/input_context_policy_v1.json": "ce813d5cc55c36c9f464ed278ba9d3b7b181bc61fb979d560208529f2581224a",
+      "config/integration_configs_v1.json": "7ce348da281bb9fb77795d8922d66d5b441d774bd654a24583237040839ab0f1",
+      "config/output_contract_v2.json": "73723f2aba7a2aaf47584cfe382e466c9e8ed95038088c4de4563ed710db8a6a",
+      "config/guardrails_v2.json": "b0e47c603a2fce87f57fb2986c1ef1b550f84fc305b566e59ee5a57e20f849cc",
+      "config/security_tests_v1.json": "bf8365e4b99b676033c7420c734a8fd61ba9e7aee797f15689891b7d27c6fdcc",
+      "evaluation/week5_private_eval.json": "e3a6e53c3a37df4c79b90892a902edfc5afbd8f616f536c05efd6eddf62a31e7"
+    },
+    "dependencies": {
+      "python": "3.13.18",
+      "google-genai": "3.12.0",
+      "pydantic": "2.14.4"
+    },
+    "runner": "notebooks/week6_ai_integration.ipynb"
+  }
+}

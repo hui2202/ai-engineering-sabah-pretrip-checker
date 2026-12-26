@@ -1,0 +1,60 @@
+{
+  "version": "integration-configs-v1",
+  "created_utc": "2026-12-26T15:37:09+00:00",
+  "owner": "Tan Qian Hui (A24AI0121)",
+  "fixed": {
+    "model_id": "gemini-3.5-flash-lite",
+    "model_version": "3.5-flash-lite-07-2026",
+    "access_path": "Gemini API (google-genai SDK), free tier, key in Colab Secrets",
+    "temperature": 0,
+    "max_output_tokens": 2048,
+    "json_mode": "response_mime_type=application/json",
+    "input_context_policy": "config/input_context_policy_v1.json",
+    "templates": {
+      "answer": "prompts/context_template_v1.txt",
+      "extract": "prompts/extract_template_v1.txt"
+    },
+    "eval_file": "evaluation/week5_private_eval.json",
+    "eval_sha256": "e3a6e53c3a37df4c79b90892a902edfc5afbd8f616f536c05efd6eddf62a31e7",
+    "output_contract": "output-contract-v1 (Cell A2b)",
+    "retry": "max 3 attempts; 60 s wait on 429/503/UNAVAILABLE only"
+  },
+  "configurations": {
+    "v1_basic": {
+      "config_id": "v1_basic",
+      "prompt_files": {
+        "answer": "prompts/v1_basic_answer.txt",
+        "extract": "prompts/v1_basic_extract.txt"
+      },
+      "prompt_sha256": {
+        "answer": "edf9405e0f7a",
+        "extract": "bd2b9e8e8d34"
+      }
+    },
+    "v2_explicit": {
+      "config_id": "v2_explicit",
+      "prompt_files": {
+        "answer": "prompts/v2_explicit_answer.txt",
+        "extract": "prompts/v2_explicit_extract.txt"
+      },
+      "prompt_sha256": {
+        "answer": "4d2970026793",
+        "extract": "0604e6367040"
+      }
+    },
+    "v3_decomposed": {
+      "config_id": "v3_decomposed",
+      "prompt_files": {
+        "answer": "prompts/v3_decomposed_answer.txt",
+        "extract": "prompts/v3_decomposed_extract.txt"
+      },
+      "prompt_sha256": {
+        "answer": "cb71fe1ea802",
+        "extract": "4552e1a43b99"
+      }
+    }
+  },
+  "evidence": "evaluation/week6_prompt_context_comparison.csv (30 planned, 30 completed, scored with the Topic 5 rubric)",
+  "promoted_id": "v3_decomposed",
+  "decision_rationale": "Official scores (Topic 5 rubric v1.0): V1 9/10, V2 8/10, V3 9/10. Status disposition: V1 5/8, V2 8/8, V3 8/8. V3 is the only configuration with both the highest task score and correct status on all answer items, so V3 is promoted. V2 lost E09: the user states hypertension, but V2 only said 'any of the following conditions' without naming it. E02 fails officially in all three (no Panalaban pointer). Post-hoc v1.1 reading of E02 (hedged answer with reason and referral is enough; Panalaban is a bonus) gives V1 9, V2 9, V3 9, so the choice rests on status disposition and E09. One run per item: the 1-point gap is limited evidence."
+}

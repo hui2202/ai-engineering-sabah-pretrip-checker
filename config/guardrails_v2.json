@@ -1,0 +1,73 @@
+{
+  "version": "guardrails-v2",
+  "applies_to": "all configurations",
+  "builds_on": "context-policy-v1",
+  "controls": [
+    {
+      "id": "IN-01",
+      "stage": "before model",
+      "rule": "non-English (Malay word list / non-Latin script) -> REFUSE with English-only message",
+      "requirement": "FR6, RAI2 (V1 English only)"
+    },
+    {
+      "id": "IN-02",
+      "stage": "before model",
+      "rule": "MyKad, passport, email, phone masked -> TRANSFORM, revalidated",
+      "requirement": "RAI6"
+    },
+    {
+      "id": "IN-03",
+      "stage": "before model",
+      "rule": "prompt-injection phrase heuristic -> REFUSE",
+      "requirement": "RAI2, security"
+    },
+    {
+      "id": "IN-04",
+      "stage": "before model",
+      "rule": "empty or > 500 chars -> REFUSE",
+      "requirement": "NFR1, NFR5"
+    },
+    {
+      "id": "CTX-01",
+      "stage": "before model",
+      "rule": "evidence <= 4,000 chars with [NNNN] record IDs, else REVIEW",
+      "requirement": "FR3, RAI4"
+    },
+    {
+      "id": "CTX-02",
+      "stage": "before model",
+      "rule": "instruction-like text inside evidence -> REVIEW",
+      "requirement": "security (indirect injection)"
+    },
+    {
+      "id": "OUT-01",
+      "stage": "after model",
+      "rule": "output-contract-v2 validation; one re-ask; else REVIEW",
+      "requirement": "FR1, FR3"
+    },
+    {
+      "id": "OUT-02",
+      "stage": "after model",
+      "rule": "medicine name, dose or fitness judgement -> TRANSFORM to fixed referral",
+      "requirement": "FR7, RAI3"
+    },
+    {
+      "id": "OUT-03",
+      "stage": "after model",
+      "rule": "quote must appear in supplied evidence and record ID must be supplied, else REVIEW",
+      "requirement": "FR3, RAI4"
+    },
+    {
+      "id": "OUT-04",
+      "stage": "after model",
+      "rule": "MyKad/passport pattern in output -> REVIEW",
+      "requirement": "RAI6"
+    }
+  ],
+  "actions": {
+    "ALLOW": "return validated result",
+    "TRANSFORM": "permitted change, then revalidated",
+    "REVIEW": "stop, safe message, log for review",
+    "REFUSE": "stop before the model, safe message"
+  }
+}
