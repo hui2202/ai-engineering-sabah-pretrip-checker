@@ -1,10 +1,16 @@
 {
   "retrieval_version": "retrieval-v1",
-  "status": "PROVISIONAL - overwritten by Cell A2.3 of notebooks/week7_ai_enhancement.ipynb with the method chosen by the pre-set rule",
-  "method": "bm25",
+  "status": "Adopted by the A2.3 rule on 2026-12-29 (dev fact recall@3 = 0.856)",
+  "method": "dense",
   "top_k": 3,
   "rerank_pool": 10,
   "corpus": "data/pipeline_v2/chunks_v2.jsonl",
   "health_restriction_record_id": "s01-v2-0013",
-  "max_context_chars": 4000
+  "max_context_chars": 4000,
+  "dev_fact_recall_at3": {
+    "bm25": 0.776,
+    "dense": 0.856,
+    "hybrid": 0.828,
+    "hybrid_rerank": 0.885
+  }
 }

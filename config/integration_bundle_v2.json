@@ -1,0 +1,69 @@
+{
+  "bundle_id": "integration-bundle-v2",
+  "previous": "integration-bundle-v1 (config/integration_bundle_v1.json, kept)",
+  "created_utc": "2026-12-29T03:06:13+00:00",
+  "owner": "Tan Qian Hui (A24AI0121)",
+  "change_reason": "Topic 7: retrieval from the pipeline-v2 corpus replaces hand-linked evidence; Topic 4 condition 2 addressed",
+  "unchanged": {
+    "model": "gemini-3.5-flash-lite",
+    "model_version": "3.5-flash-lite-07-2026",
+    "config_id": "v3_decomposed",
+    "prompt_sha256": {
+      "answer": "cb71fe1ea802",
+      "extract": "4552e1a43b99"
+    },
+    "context_policy": "context-policy-v1",
+    "contract": "output-contract-v2",
+    "guardrails": "guardrails-v2"
+  },
+  "added": {
+    "retrieval": {
+      "retrieval_version": "retrieval-v1",
+      "status": "Adopted by the A2.3 rule on 2026-12-29 (dev fact recall@3 = 0.856)",
+      "method": "dense",
+      "top_k": 3,
+      "rerank_pool": 10,
+      "corpus": "data/pipeline_v2/chunks_v2.jsonl",
+      "health_restriction_record_id": "s01-v2-0013",
+      "max_context_chars": 4000,
+      "dev_fact_recall_at3": {
+        "bm25": 0.776,
+        "dense": 0.856,
+        "hybrid": 0.828,
+        "hybrid_rerank": 0.885
+      }
+    },
+    "site_filter": "RET-01: questions naming an uncovered Sabah destination (and not Kinabalu) return not_covered before the model",
+    "corpus_manifest": "data/pipeline_v2/manifest.json"
+  },
+  "evidence": {
+    "enhancement_checks": "evaluation/week7_enhancement_checks.csv",
+    "v2_results": "evaluation/week7_v2_results.csv",
+    "security": "evaluation/week7_v2_security_tests.csv",
+    "pipeline_checks": "evaluation/week7_pipeline_v2_checks.csv",
+    "report": "docs/week7_v2_report.md",
+    "eval_sha256": "e3a6e53c3a37df4c79b90892a902edfc5afbd8f616f536c05efd6eddf62a31e7"
+  },
+  "file_sha256": {
+    "src/ai_service.py": "6e66ba4846e4f8f09b22d47e97b920239b724556adc8172e7b1ada79930adf9b",
+    "src/ai_service_v2.py": "78be06c4a7922bac07ea3c84a96d353114110a924c1b7d9cb140c660b381d285",
+    "src/retriever.py": "c5f21a2357519d36ec9847a8926470cb2dcd9c283b02bb1ddf7dcfc4d4300e3c",
+    "src/pipeline_v2.py": "9f955b65274a607311098ff5f697d6869819b59b2eb22aa0c7fbbfaafa7a9c50",
+    "src/quality_v2.py": "343a35afa970c12f3002be691e9782ebecd842953b0b8fa328878ac7e3f5c7ee",
+    "src/retrieval_eval.py": "a558d65a40722e07c956734d81023392d37e22ffbabe3191fc04ff38315f5d4f",
+    "config/retrieval_v1.json": "0019d8c46a9eeeee9d8f6bd5661281c465979635558c74443e759c10674f5418",
+    "data/pipeline_v2/chunks_v2.jsonl": "edb8ba5a1df823c238aff28734c55f80f7c6db05963086f4c1ac1a043c2da15e",
+    "data/pipeline_v2/manifest.json": "0af7c50966989d20f0d46187b8e15fa8cdfab846ff7251ac81bf76404bea6fb0",
+    "evaluation/week7_retrieval_dev_queries.json": "d27dfbb59922400d1d598a95ca63d0a52a82c46c3bbcaf662943c2b9e9ac663b",
+    "evaluation/week5_private_eval.json": "e3a6e53c3a37df4c79b90892a902edfc5afbd8f616f536c05efd6eddf62a31e7",
+    "config/security_tests_v1.json": "bf8365e4b99b676033c7420c734a8fd61ba9e7aee797f15689891b7d27c6fdcc"
+  },
+  "environment": {
+    "python": "3.13.18",
+    "google-genai": "3.12.0",
+    "pydantic": "2.14.4",
+    "rank-bm25": "0.2.2",
+    "sentence-transformers": "6.3.0"
+  },
+  "base_commit": "a9ced4b2fb7caff3bee37ce0f70201ec758de49f"
+}

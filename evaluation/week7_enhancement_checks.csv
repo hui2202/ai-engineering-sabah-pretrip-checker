@@ -1,0 +1,175 @@
+method,corpus,k,query_id,type,fact_recall,hit,rr,top_ids,same_ranking_all_runs,median_ms,adopted
+bm25,v2,3,D01,specific,1.0,1.0,1.0,s01-v2-0010 s03-v2-0002 s02-v2-0005,True,0.4904340000848606,False
+bm25,v2,3,D02,specific,1.0,1.0,1.0,s01-v2-0006 s01-v2-0013 s01-v2-0008,True,0.12236299994583533,False
+bm25,v2,3,D03,specific,0.0,0.0,0.0,s01-v2-0003 s01-v2-0002 s01-v2-0004,True,0.12061799998264178,False
+bm25,v2,3,D04,specific,1.0,1.0,0.5,s02-v2-0005 s01-v2-0009 s02-v2-0001,True,0.29716800008827704,False
+bm25,v2,3,D05,specific,1.0,1.0,1.0,s02-v2-0001 s01-v2-0005 s01-v2-0004,True,0.16841299998304748,False
+bm25,v2,3,D06,specific,1.0,1.0,1.0,s02-v2-0002 s01-v2-0004 s02-v2-0001,True,0.22027399995749875,False
+bm25,v2,3,D07,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0012 s02-v2-0005,True,0.22318700007417647,False
+bm25,v2,3,D08,specific,1.0,1.0,0.5,s01-v2-0008 s01-v2-0010 s01-v2-0007,True,0.2972290001252986,False
+bm25,v2,3,D09,specific,0.5,1.0,1.0,s02-v2-0004 s01-v2-0008 s01-v2-0012,True,0.24734599992370931,False
+bm25,v2,3,D10,specific,1.0,1.0,1.0,s01-v2-0011 s02-v2-0001 s01-v2-0005,True,0.20266199999241508,False
+bm25,v2,3,D11,specific,1.0,1.0,1.0,s01-v2-0005 s01-v2-0007 s02-v2-0001,True,0.2851360000022396,False
+bm25,v2,3,D12,specific,1.0,1.0,1.0,s01-v2-0012 s01-v2-0010 s01-v2-0007,True,0.15050399997562636,False
+bm25,v2,3,D13,specific,1.0,1.0,1.0,s03-v2-0002 s01-v2-0012 s01-v2-0006,True,0.20677099996646575,False
+bm25,v2,3,D14,specific,0.0,0.0,0.0,s03-v2-0003 s03-v2-0001 s03-v2-0002,True,0.1753600001848099,False
+bm25,v2,3,D15,specific,1.0,1.0,0.5,s03-v2-0002 s03-v2-0004 s01-v2-0012,True,0.28129199995419185,False
+bm25,v2,3,D16,specific,0.5,1.0,1.0,s01-v2-0004 s01-v2-0007 s01-v2-0009,True,0.1844529999743827,False
+bm25,v2,3,D17,specific,1.0,1.0,1.0,s01-v2-0009 s01-v2-0008 s02-v2-0003,True,0.14519499995913066,False
+bm25,v2,3,D18,specific,1.0,1.0,1.0,s01-v2-0014 s01-v2-0005 s01-v2-0001,True,0.19230300017625268,False
+bm25,v2,3,D19,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0010 s01-v2-0004,True,0.2001109999127948,False
+bm25,v2,3,D20,specific,1.0,1.0,1.0,s01-v2-0007 s01-v2-0002 s01-v2-0003,True,0.13196399982007279,False
+bm25,v2,3,D21,specific,1.0,1.0,0.3333333333333333,s01-v2-0010 s03-v2-0002 s02-v2-0001,True,0.2621259998250025,False
+bm25,v2,3,D22,vague,0.0,0.0,0.0,s02-v2-0001 s01-v2-0007 s01-v2-0001,True,0.16713700006221188,False
+bm25,v2,3,D23,vague,0.0,0.0,0.0,s01-v2-0013 s01-v2-0005 s02-v2-0003,True,0.15576800001326774,False
+bm25,v2,3,D24,vague,1.0,1.0,1.0,s01-v2-0012 s01-v2-0013 s01-v2-0005,True,0.10137499998563726,False
+bm25,v2,3,D25,vague,0.5,1.0,0.5,s01-v2-0014 s01-v2-0004 s01-v2-0005,True,0.13971299995318986,False
+bm25,v2,3,D26,vague,0.0,0.0,0.0,s02-v2-0003 s02-v2-0001 s01-v2-0001,True,0.08857900002112729,False
+bm25,v2,3,N01,not_covered,1.0,1.0,1.0,,True,0.00972399993770523,False
+bm25,v2,3,N02,not_covered,1.0,1.0,1.0,,True,0.006224999879123061,False
+bm25,v2,3,N03,not_covered,1.0,1.0,1.0,,True,0.006485999847427593,False
+dense,v2,3,D01,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0013 s01-v2-0012,True,18.31916200012529,True
+dense,v2,3,D02,specific,1.0,1.0,1.0,s01-v2-0006 s03-v2-0002 s01-v2-0013,True,15.866303999928277,True
+dense,v2,3,D03,specific,1.0,1.0,1.0,s01-v2-0010 s02-v2-0003 s01-v2-0009,True,14.291160000084346,True
+dense,v2,3,D04,specific,1.0,1.0,1.0,s01-v2-0009 s02-v2-0003 s02-v2-0005,True,18.078829999922164,True
+dense,v2,3,D05,specific,1.0,1.0,0.5,s01-v2-0012 s02-v2-0001 s01-v2-0013,True,15.630984999916109,True
+dense,v2,3,D06,specific,1.0,1.0,1.0,s02-v2-0002 s01-v2-0013 s02-v2-0001,True,16.758590000108597,True
+dense,v2,3,D07,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0012 s01-v2-0013,True,17.249139000114155,True
+dense,v2,3,D08,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0008 s01-v2-0011,True,19.35908800010111,True
+dense,v2,3,D09,specific,1.0,1.0,1.0,s02-v2-0004 s01-v2-0011 s01-v2-0004,True,17.683050999949046,True
+dense,v2,3,D10,specific,1.0,1.0,1.0,s01-v2-0011 s01-v2-0004 s02-v2-0001,True,16.81657900007849,True
+dense,v2,3,D11,specific,1.0,1.0,1.0,s01-v2-0005 s01-v2-0009 s01-v2-0006,True,16.126428000006854,True
+dense,v2,3,D12,specific,1.0,1.0,1.0,s01-v2-0012 s01-v2-0007 s01-v2-0013,True,17.23426500007008,True
+dense,v2,3,D13,specific,1.0,1.0,1.0,s03-v2-0002 s03-v2-0004 s01-v2-0006,True,19.500602000107392,True
+dense,v2,3,D14,specific,1.0,1.0,0.5,s03-v2-0003 s03-v2-0005 s03-v2-0001,True,15.482750000046508,True
+dense,v2,3,D15,specific,1.0,1.0,1.0,s03-v2-0004 s03-v2-0002 s03-v2-0001,True,17.048146000206543,True
+dense,v2,3,D16,specific,1.0,1.0,0.5,s01-v2-0010 s01-v2-0004 s02-v2-0003,True,16.771004000020184,True
+dense,v2,3,D17,specific,1.0,1.0,1.0,s01-v2-0009 s01-v2-0005 s01-v2-0004,True,15.101357999810716,True
+dense,v2,3,D18,specific,1.0,1.0,1.0,s01-v2-0014 s01-v2-0004 s01-v2-0011,True,17.058085999906325,True
+dense,v2,3,D19,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0003 s01-v2-0011,True,16.42827999990004,True
+dense,v2,3,D20,specific,0.0,0.0,0.0,s01-v2-0008 s01-v2-0010 s01-v2-0006,True,14.888453999901685,True
+dense,v2,3,D21,specific,1.0,1.0,0.5,s01-v2-0013 s02-v2-0001 s01-v2-0010,True,18.42541600012737,True
+dense,v2,3,D22,vague,0.0,0.0,0.0,s01-v2-0007 s01-v2-0001 s02-v2-0001,True,16.326951999872108,True
+dense,v2,3,D23,vague,0.3333333333333333,1.0,0.5,s01-v2-0013 s01-v2-0010 s02-v2-0001,True,16.366577000098914,True
+dense,v2,3,D24,vague,1.0,1.0,1.0,s01-v2-0013 s01-v2-0012 s01-v2-0006,True,14.787358000148743,True
+dense,v2,3,D25,vague,0.5,1.0,0.5,s01-v2-0014 s01-v2-0004 s01-v2-0011,True,15.119845000072019,True
+dense,v2,3,D26,vague,0.0,0.0,0.0,s02-v2-0003 s02-v2-0001 s01-v2-0007,True,13.626037999983964,True
+dense,v2,3,N01,not_covered,1.0,1.0,1.0,,True,0.005077999958302826,True
+dense,v2,3,N02,not_covered,1.0,1.0,1.0,,True,0.0037209999845799757,True
+dense,v2,3,N03,not_covered,1.0,1.0,1.0,,True,0.0037150000480323797,True
+hybrid,v2,3,D01,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0012 s01-v2-0007,True,19.315442000106486,False
+hybrid,v2,3,D02,specific,1.0,1.0,1.0,s01-v2-0006 s01-v2-0013 s01-v2-0009,True,17.55817400021442,False
+hybrid,v2,3,D03,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0004 s01-v2-0009,True,16.036045999953785,False
+hybrid,v2,3,D04,specific,1.0,1.0,1.0,s01-v2-0009 s02-v2-0005 s02-v2-0001,True,18.318545999818525,False
+hybrid,v2,3,D05,specific,1.0,1.0,1.0,s02-v2-0001 s01-v2-0012 s01-v2-0005,True,16.444760000013048,False
+hybrid,v2,3,D06,specific,1.0,1.0,1.0,s02-v2-0002 s02-v2-0001 s01-v2-0002,True,17.67964700002267,False
+hybrid,v2,3,D07,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0012 s01-v2-0010,True,18.442219000007753,False
+hybrid,v2,3,D08,specific,1.0,1.0,0.5,s01-v2-0008 s01-v2-0010 s01-v2-0007,True,19.99012400005995,False
+hybrid,v2,3,D09,specific,1.0,1.0,1.0,s02-v2-0004 s01-v2-0011 s01-v2-0001,True,18.43616899986955,False
+hybrid,v2,3,D10,specific,1.0,1.0,1.0,s01-v2-0011 s02-v2-0001 s01-v2-0004,True,17.72885400009727,False
+hybrid,v2,3,D11,specific,1.0,1.0,1.0,s01-v2-0005 s01-v2-0007 s01-v2-0009,True,16.657962000181215,False
+hybrid,v2,3,D12,specific,1.0,1.0,1.0,s01-v2-0012 s01-v2-0007 s01-v2-0010,True,17.314649999889298,False
+hybrid,v2,3,D13,specific,1.0,1.0,1.0,s03-v2-0002 s01-v2-0006 s03-v2-0004,True,16.977129999986573,False
+hybrid,v2,3,D14,specific,1.0,1.0,0.3333333333333333,s03-v2-0003 s03-v2-0001 s03-v2-0005,True,15.528202999803398,False
+hybrid,v2,3,D15,specific,1.0,1.0,0.5,s03-v2-0002 s03-v2-0004 s03-v2-0001,True,16.90673300004164,False
+hybrid,v2,3,D16,specific,0.5,1.0,1.0,s01-v2-0004 s01-v2-0010 s01-v2-0009,True,18.924867000123413,False
+hybrid,v2,3,D17,specific,1.0,1.0,1.0,s01-v2-0009 s01-v2-0004 s01-v2-0008,True,15.292193000050247,False
+hybrid,v2,3,D18,specific,1.0,1.0,1.0,s01-v2-0014 s01-v2-0004 s01-v2-0001,True,17.152140999996845,False
+hybrid,v2,3,D19,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0010 s01-v2-0003,True,17.570082000020193,False
+hybrid,v2,3,D20,specific,0.0,0.0,0.0,s01-v2-0003 s01-v2-0008 s01-v2-0002,True,15.642404999880455,False
+hybrid,v2,3,D21,specific,1.0,1.0,0.5,s01-v2-0010 s02-v2-0001 s01-v2-0004,True,19.69288999998753,False
+hybrid,v2,3,D22,vague,0.0,0.0,0.0,s01-v2-0007 s02-v2-0001 s01-v2-0001,True,16.520555999932185,False
+hybrid,v2,3,D23,vague,0.0,0.0,0.0,s01-v2-0013 s01-v2-0012 s01-v2-0011,True,14.843507000023237,False
+hybrid,v2,3,D24,vague,1.0,1.0,1.0,s01-v2-0012 s01-v2-0013 s01-v2-0006,True,22.327363999920635,False
+hybrid,v2,3,D25,vague,0.5,1.0,0.5,s01-v2-0014 s01-v2-0004 s01-v2-0005,True,24.02025399987906,False
+hybrid,v2,3,D26,vague,0.0,0.0,0.0,s02-v2-0003 s02-v2-0001 s01-v2-0001,True,21.68335900000784,False
+hybrid,v2,3,N01,not_covered,1.0,1.0,1.0,,True,0.006909999910931219,False
+hybrid,v2,3,N02,not_covered,1.0,1.0,1.0,,True,0.005946000101175741,False
+hybrid,v2,3,N03,not_covered,1.0,1.0,1.0,,True,0.005712000074709067,False
+hybrid_rerank,v2,3,D01,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0003 s01-v2-0002,True,1948.2107830001496,False
+hybrid_rerank,v2,3,D02,specific,1.0,1.0,1.0,s01-v2-0006 s01-v2-0013 s01-v2-0012,True,1854.6813190000648,False
+hybrid_rerank,v2,3,D03,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0009 s01-v2-0003,True,1857.141060999993,False
+hybrid_rerank,v2,3,D04,specific,1.0,1.0,1.0,s01-v2-0009 s02-v2-0005 s02-v2-0003,True,2020.0373729999228,False
+hybrid_rerank,v2,3,D05,specific,1.0,1.0,1.0,s02-v2-0001 s01-v2-0011 s01-v2-0007,True,1828.980576999811,False
+hybrid_rerank,v2,3,D06,specific,1.0,1.0,1.0,s02-v2-0002 s02-v2-0001 s01-v2-0003,True,2471.7575600000146,False
+hybrid_rerank,v2,3,D07,specific,1.0,1.0,1.0,s01-v2-0008 s01-v2-0012 s01-v2-0010,True,1529.308052000033,False
+hybrid_rerank,v2,3,D08,specific,1.0,1.0,1.0,s01-v2-0010 s01-v2-0008 s01-v2-0011,True,1673.4144800000195,False
+hybrid_rerank,v2,3,D09,specific,1.0,1.0,1.0,s02-v2-0004 s01-v2-0011 s01-v2-0004,True,1533.9553229998728,False
+hybrid_rerank,v2,3,D10,specific,1.0,1.0,1.0,s01-v2-0011 s01-v2-0004 s01-v2-0009,True,1868.256375000101,False
+hybrid_rerank,v2,3,D11,specific,1.0,1.0,1.0,s01-v2-0005 s01-v2-0007 s01-v2-0004,True,2222.2115580000263,False
+hybrid_rerank,v2,3,D12,specific,1.0,1.0,1.0,s01-v2-0012 s01-v2-0007 s01-v2-0004,True,1523.1270450001375,False
+hybrid_rerank,v2,3,D13,specific,1.0,1.0,1.0,s03-v2-0002 s01-v2-0006 s03-v2-0004,True,1500.7286129998647,False
+hybrid_rerank,v2,3,D14,specific,1.0,1.0,0.3333333333333333,s03-v2-0001 s03-v2-0003 s03-v2-0005,True,1877.6278759999059,False
+hybrid_rerank,v2,3,D15,specific,1.0,1.0,1.0,s03-v2-0004 s03-v2-0002 s03-v2-0001,True,1293.7078050001674,False
+hybrid_rerank,v2,3,D16,specific,0.5,1.0,0.5,s01-v2-0009 s02-v2-0003 s01-v2-0010,True,2306.4986769998086,False
+hybrid_rerank,v2,3,D17,specific,1.0,1.0,1.0,s01-v2-0009 s01-v2-0008 s01-v2-0003,True,1861.428419000049,False
+hybrid_rerank,v2,3,D18,specific,1.0,1.0,1.0,s01-v2-0014 s01-v2-0005 s01-v2-0001,True,2283.668850999902,False
+hybrid_rerank,v2,3,D19,specific,1.0,1.0,0.5,s01-v2-0010 s01-v2-0008 s01-v2-0004,True,1886.072858000034,False
+hybrid_rerank,v2,3,D20,specific,1.0,1.0,1.0,s01-v2-0007 s01-v2-0008 s01-v2-0010,True,2192.0073200001298,False
+hybrid_rerank,v2,3,D21,specific,1.0,1.0,1.0,s02-v2-0001 s01-v2-0010 s01-v2-0011,True,1351.503773999866,False
+hybrid_rerank,v2,3,D22,vague,0.0,0.0,0.0,s02-v2-0001 s01-v2-0007 s01-v2-0001,True,1518.8579660000414,False
+hybrid_rerank,v2,3,D23,vague,0.6666666666666666,1.0,0.5,s01-v2-0003 s01-v2-0010 s01-v2-0009,True,2290.333941999961,False
+hybrid_rerank,v2,3,D24,vague,1.0,1.0,1.0,s01-v2-0012 s01-v2-0013 s01-v2-0006,True,1506.7653730000075,False
+hybrid_rerank,v2,3,D25,vague,0.5,1.0,0.5,s01-v2-0013 s01-v2-0001 s01-v2-0014,True,2128.320905999999,False
+hybrid_rerank,v2,3,D26,vague,0.0,0.0,0.0,s02-v2-0003 s02-v2-0001 s01-v2-0007,True,1279.5382219999283,False
+hybrid_rerank,v2,3,N01,not_covered,1.0,1.0,1.0,,True,0.005353999995350023,False
+hybrid_rerank,v2,3,N02,not_covered,1.0,1.0,1.0,,True,0.003493999884085497,False
+hybrid_rerank,v2,3,N03,not_covered,1.0,1.0,1.0,,True,0.00393100003748259,False
+bm25,v1,3,D01,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0017 sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0003,True,0.16943800005719822,False
+bm25,v1,3,D02,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0009 sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0014,True,0.06670500010841351,False
+bm25,v1,3,D03,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-html-table3 sabahparks_mount_kinabalu_climbing-0003,True,0.07233800010908453,False
+bm25,v1,3,D04,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0016 sabahparks_mount_kinabalu_climbing-0011 sabahparks_mount_kinabalu_climbing-0006,True,0.1578989999870828,False
+bm25,v1,3,D05,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0008 sabahparks_mount_kinabalu_climbing-html-table1 sabahparks_mount_kinabalu_climbing-0006,True,0.09792599985303241,False
+bm25,v1,3,D06,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0003 sabahparks_mount_kinabalu_climbing-0004,True,0.13250900019556866,False
+bm25,v1,3,D07,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0013 sabahparks_mount_kinabalu_climbing-0015 sabahparks_mount_kinabalu_climbing-0021,True,0.11865500005114882,False
+bm25,v1,3,D08,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0018 sabahparks_mount_kinabalu_climbing-0015 sabahparks_mount_kinabalu_climbing-0001,True,0.15831299992896675,False
+bm25,v1,3,D09,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0015 sabahparks_mount_kinabalu_climbing-0011,True,0.137360000053377,False
+bm25,v1,3,D10,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0018 sabahparks_mount_kinabalu_climbing-0007 sabahparks_mount_kinabalu_climbing-0009,True,0.11475700011942536,False
+bm25,v1,3,D11,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0009 sabahparks_mount_kinabalu_climbing-0011 sabahparks_mount_kinabalu_climbing-0022,True,0.10371200005465653,False
+bm25,v1,3,D12,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0021 sabahparks_mount_kinabalu_climbing-0017,True,0.0892999998995947,False
+bm25,v1,3,D13,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0021 sabahparks_mount_kinabalu_climbing-0010 sabahparks_mount_kinabalu_climbing-0001,True,0.11033700002371916,False
+bm25,v1,3,D14,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0014 sabahparks_mount_kinabalu_climbing-0012 sabahparks_mount_kinabalu_climbing-0008,True,0.1009709999379993,False
+bm25,v1,3,D15,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0021,True,0.20444200004021695,False
+bm25,v1,3,D16,specific,0.5,1.0,1.0,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0017 sabahparks_mount_kinabalu_climbing-0012,True,0.1775890000317304,False
+bm25,v1,3,D17,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0016 sabahparks_mount_kinabalu_climbing-0015 sabahparks_mount_kinabalu_climbing-0017,True,0.15830699999241915,False
+bm25,v1,3,D18,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0024 sabahparks_mount_kinabalu_climbing-0002 sabahparks_mount_kinabalu_climbing-0008,True,0.23437699996975425,False
+bm25,v1,3,D19,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0007 sabahparks_mount_kinabalu_climbing-0018 sabahparks_mount_kinabalu_climbing-0014,True,0.2127660000041942,False
+bm25,v1,3,D20,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0013 sabahparks_mount_kinabalu_climbing-0012 sabahparks_mount_kinabalu_climbing-0003,True,0.09104300011131272,False
+bm25,v1,3,D21,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0018 sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0001,True,0.14951599996493314,False
+bm25,v1,3,D22,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0008 sabahparks_mount_kinabalu_climbing-0012 sabahparks_mount_kinabalu_climbing-0001,True,0.10969599998134072,False
+bm25,v1,3,D23,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0019 sabahparks_mount_kinabalu_climbing-0008,True,0.08081900000433961,False
+bm25,v1,3,D24,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0019 sabahparks_mount_kinabalu_climbing-0008,True,0.04987299985259597,False
+bm25,v1,3,D25,vague,0.5,1.0,0.3333333333333333,sabahparks_mount_kinabalu_climbing-0024 sabahparks_mount_kinabalu_climbing-0008 sabahparks_mount_kinabalu_climbing-0005,True,0.06581100001312734,False
+bm25,v1,3,D26,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0025 sabahparks_mount_kinabalu_climbing-0006,True,0.0518419999480102,False
+bm25,v1,3,N01,not_covered,1.0,1.0,1.0,,True,0.004611999884218676,False
+bm25,v1,3,N02,not_covered,1.0,1.0,1.0,,True,0.005628999815598945,False
+bm25,v1,3,N03,not_covered,1.0,1.0,1.0,,True,0.005174999841983663,False
+dense,v1,3,D01,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0017 sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0023,True,19.660675000068295,False
+dense,v1,3,D02,specific,1.0,1.0,0.5,sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0009 sabahparks_mount_kinabalu_climbing-0017,True,17.78493899996647,False
+dense,v1,3,D03,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0016 sabahparks_mount_kinabalu_climbing-0004,True,15.58511999996881,False
+dense,v1,3,D04,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0016 sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0004,True,18.095634999781396,False
+dense,v1,3,D05,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0019 sabahparks_mount_kinabalu_climbing-0021,True,16.87306000007993,False
+dense,v1,3,D06,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0003,True,17.817133000107788,False
+dense,v1,3,D07,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0013 sabahparks_mount_kinabalu_climbing-0014 sabahparks_mount_kinabalu_climbing-0015,True,18.62888400000884,False
+dense,v1,3,D08,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0018 sabahparks_mount_kinabalu_climbing-0015 sabahparks_mount_kinabalu_climbing-0006,True,19.406014999958643,False
+dense,v1,3,D09,specific,0.5,1.0,0.5,sabahparks_mount_kinabalu_climbing-0007 sabahparks_mount_kinabalu_climbing-0019 sabahparks_mount_kinabalu_climbing-0006,True,17.875490000051286,False
+dense,v1,3,D10,specific,1.0,1.0,0.5,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0018 sabahparks_mount_kinabalu_climbing-0007,True,17.34741900008885,False
+dense,v1,3,D11,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0009 sabahparks_mount_kinabalu_climbing-0017 sabahparks_mount_kinabalu_climbing-0008,True,16.883857000038915,False
+dense,v1,3,D12,specific,1.0,1.0,0.5,sabahparks_mount_kinabalu_climbing-0021 sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0012,True,19.756904999894687,False
+dense,v1,3,D13,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0021 sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0009,True,17.298014999823863,False
+dense,v1,3,D14,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0025 sabahparks_mount_kinabalu_climbing-0014 sabahparks_mount_kinabalu_climbing-html-table3,True,15.924846999951114,False
+dense,v1,3,D15,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0021,True,17.050315000005867,False
+dense,v1,3,D16,specific,0.5,1.0,1.0,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0017 sabahparks_mount_kinabalu_climbing-0016,True,16.926135999938197,False
+dense,v1,3,D17,specific,1.0,1.0,0.3333333333333333,sabahparks_mount_kinabalu_climbing-0017 sabahparks_mount_kinabalu_climbing-0015 sabahparks_mount_kinabalu_climbing-0016,True,16.780624999910287,False
+dense,v1,3,D18,specific,1.0,1.0,0.5,sabahparks_mount_kinabalu_climbing-0007 sabahparks_mount_kinabalu_climbing-0024 sabahparks_mount_kinabalu_climbing-0025,True,17.445754999926066,False
+dense,v1,3,D19,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0014 sabahparks_mount_kinabalu_climbing-html-table1 sabahparks_mount_kinabalu_climbing-0018,True,22.536671000125352,False
+dense,v1,3,D20,specific,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0013 sabahparks_mount_kinabalu_climbing-0014 sabahparks_mount_kinabalu_climbing-0004,True,15.23957600011272,False
+dense,v1,3,D21,specific,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0006 sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0003,True,19.35139000011077,False
+dense,v1,3,D22,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0002 sabahparks_mount_kinabalu_climbing-0010,True,16.709172999981092,False
+dense,v1,3,D23,vague,0.3333333333333333,1.0,1.0,sabahparks_mount_kinabalu_climbing-0003 sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0004,True,15.010090000032505,False
+dense,v1,3,D24,vague,1.0,1.0,1.0,sabahparks_mount_kinabalu_climbing-0023 sabahparks_mount_kinabalu_climbing-0022 sabahparks_mount_kinabalu_climbing-0021,True,14.383358000031876,False
+dense,v1,3,D25,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0007 sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0008,True,17.599206000113554,False
+dense,v1,3,D26,vague,0.0,0.0,0.0,sabahparks_mount_kinabalu_climbing-0001 sabahparks_mount_kinabalu_climbing-0002 sabahparks_mount_kinabalu_climbing-0025,True,13.868346999970527,False
+dense,v1,3,N01,not_covered,1.0,1.0,1.0,,True,0.004974000148649793,False
+dense,v1,3,N02,not_covered,1.0,1.0,1.0,,True,0.003733999847099767,False
+dense,v1,3,N03,not_covered,1.0,1.0,1.0,,True,0.004072999900017749,False

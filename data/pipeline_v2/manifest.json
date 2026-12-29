@@ -1,6 +1,6 @@
 {
   "pipeline_version": "pipeline-v2",
-  "generated_at_utc": "2026-12-29T00:42:17+00:00",
+  "generated_at_utc": "2026-12-29T02:44:39+00:00",
   "output": "data/pipeline_v2/chunks_v2.jsonl",
   "output_sha256": "edb8ba5a1df823c238aff28734c55f80f7c6db05963086f4c1ac1a043c2da15e",
   "n_chunks": 24,
