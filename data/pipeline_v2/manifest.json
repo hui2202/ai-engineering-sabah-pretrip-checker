@@ -1,0 +1,48 @@
+{
+  "pipeline_version": "pipeline-v2",
+  "generated_at_utc": "2026-12-29T00:42:17+00:00",
+  "output": "data/pipeline_v2/chunks_v2.jsonl",
+  "output_sha256": "edb8ba5a1df823c238aff28734c55f80f7c6db05963086f4c1ac1a043c2da15e",
+  "n_chunks": 24,
+  "reverify_by": "2027-02-06",
+  "sources": [
+    {
+      "source_id": "S01",
+      "file": "data/raw/sabahparks_mount_kinabalu_climbing.html",
+      "sha256": "6c9dd449d1b0ced05c9a417da9b44c60dd113d2e829cffc64411cd7f3de76509",
+      "url": "https://sabahparks.org.my/services/mount-kinabalu-climbing",
+      "owner": "Sabah Parks",
+      "role": "primary",
+      "site": "mount_kinabalu",
+      "retrieved": "2026-11-25T07:15:17Z",
+      "n_chunks": 14
+    },
+    {
+      "source_id": "S02",
+      "file": "data/raw/sabahparks_terms_and_conditions.pdf",
+      "sha256": "154608dcc21af197d08cb563b3c971450a7bbe1fce2500522e78e0803baf1a73",
+      "url": "https://reservation.sabahparks.org.my/files/TermsandCondition.pdf",
+      "owner": "Sabah Parks",
+      "role": "primary",
+      "site": "mount_kinabalu",
+      "retrieved": "2026-11-08",
+      "n_chunks": 5
+    },
+    {
+      "source_id": "S03",
+      "file": "data/raw/gec_haze_safety_advisory.pdf",
+      "sha256": "d8bfc257d28a176a8185299c4008715e6e2c89bae741d7f51b2bf7fa1e7f1994",
+      "url": "https://gec.org.my/wp-content/uploads/2025/07/20250723_haze_a4_poster_01.pdf",
+      "owner": "Global Environment Centre (NGO)",
+      "role": "secondary",
+      "site": "all_sabah",
+      "retrieved": "2026-11-08",
+      "n_chunks": 5
+    }
+  ],
+  "processing": {
+    "S01": "HTML snapshot only (PDF snapshot no longer used); chunked by h2/h3 heading; h4 kept inside its h3; small sibling sections grouped (<450 chars); heading labels attached to their heading; CTA/navigation links and site widgets removed; 6 tables -> Markdown with Week 4 captions",
+    "S02": "PDF text; one chunk per numbered clause; clause 6 (e-ticket delivery) excluded as out of scope; clause 3 letter-spacing repaired; page 3 image yields no text",
+    "S03": "PDF block layout; English half of each bilingual block kept; curved API-scale gauge not extractable (excluded); labelled secondary with an APIMS pointer"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "retrieval_version": "retrieval-v1",
+  "status": "PROVISIONAL - overwritten by Cell A2.3 of notebooks/week7_ai_enhancement.ipynb with the method chosen by the pre-set rule",
+  "method": "bm25",
+  "top_k": 3,
+  "rerank_pool": 10,
+  "corpus": "data/pipeline_v2/chunks_v2.jsonl",
+  "health_restriction_record_id": "s01-v2-0013",
+  "max_context_chars": 4000
+}

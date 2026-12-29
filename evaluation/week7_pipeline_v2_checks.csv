@@ -1,0 +1,25 @@
+record_id,source_id,section,char_count,R1_text_present,R2_in_inventory,R3_hash_matches,R4_min_length,R5_no_bad_char,R6_no_letter_spacing,R7_no_split_heading,time_sensitive,all_rules_pass
+s01-v2-0001,S01,Your Mount Kinabalu climbing guide,548,True,True,True,True,True,True,True,True,True
+s01-v2-0002,S01,Hostel Options > Lemaing Hostel,894,True,True,True,True,True,True,True,True,True
+s01-v2-0003,S01,Hostel Options > Panalaban Hostel,1264,True,True,True,True,True,True,True,True,True
+s01-v2-0004,S01,"Booking Procedure > Choose your date & hostel / Pay online immediately / Save your confirmation / Pay for the package / Conservation & certificate / Guide, transport & porter",1491,True,True,True,True,True,True,True,True,True
+s01-v2-0005,S01,Pre-Climb Preparation > Documents to bring,570,True,True,True,True,True,True,True,False,True
+s01-v2-0006,S01,Pre-Climb Preparation > Things to pack,347,True,True,True,True,True,True,False,False,False
+s01-v2-0007,S01,Climbing Itinerary > Registration & Ascent,1160,True,True,True,True,True,True,True,True,True
+s01-v2-0008,S01,Climbing Itinerary > Summit Ascent & Descent,1247,True,True,True,True,True,True,False,True,False
+s01-v2-0009,S01,Additional Fees > Conservation & certificates,754,True,True,True,True,True,True,True,True,True
+s01-v2-0010,S01,"Additional Fees > Guide, Porter & Transport Fees",697,True,True,True,True,True,True,True,True,True
+s01-v2-0011,S01,Additional Fees > Changes & cancellations,820,True,True,True,True,True,True,True,True,True
+s01-v2-0012,S01,Climbing Safety > On the trail / Stop. Stay put. Blow your whistle.,942,True,True,True,True,True,True,True,True,True
+s01-v2-0013,S01,Climbing Safety > Health restrictions for this climb,568,True,True,True,True,True,True,True,False,True
+s01-v2-0014,S01,Booking Contacts > Booking & hostel enquiries / Booking-system assistance,505,True,True,True,True,True,True,True,False,True
+s02-v2-0001,S02,Terms and Conditions > 1. Climbing Permit:,663,True,True,True,True,True,True,True,True,True
+s02-v2-0002,S02,Terms and Conditions > 2. Insurance Coverage:,536,True,True,True,True,True,True,True,True,True
+s02-v2-0003,S02,Terms and Conditions > 3. Other fees:,229,True,True,True,True,True,True,True,True,True
+s02-v2-0004,S02,Terms and Conditions > 4. Cancellation Policy:,204,True,True,True,True,True,True,True,False,True
+s02-v2-0005,S02,Terms and Conditions > 5. Change of Reservation Policy:,868,True,True,True,True,True,True,True,True,True
+s03-v2-0001,S03,Haze advisory > Haze situation (22 July 2025),412,True,True,True,True,True,True,True,True,True
+s03-v2-0002,S03,Haze advisory > Important health measures during unhealthy air quality,871,True,True,True,True,True,True,True,True,True
+s03-v2-0003,S03,Haze advisory > Indoor safety measures,352,True,True,True,True,True,True,True,False,True
+s03-v2-0004,S03,Haze advisory > When to seek immediate medical attention,376,True,True,True,True,True,True,True,False,True
+s03-v2-0005,S03,Haze advisory > For more info,455,True,True,True,True,True,True,True,False,True

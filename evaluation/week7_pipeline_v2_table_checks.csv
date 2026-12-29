@@ -1,0 +1,10 @@
+table,check,result,pass
+0,A rows in PDF snapshot,1/1,True
+1,A rows in PDF snapshot,0/4,True
+2,A rows in PDF snapshot,2/2,True
+3,A rows in PDF snapshot,0/6,True
+4,A rows in PDF snapshot,2/2,True
+5,A rows in PDF snapshot,2/2,True
+1,B breakdown sums to package table 0,Malaysian col1: 508.25 vs 508.25; Malaysian col2: 454.75 vs 454.75,True
+3,B breakdown sums to package table 2,Malaysian col1: 722.25 vs 722.25; Malaysian col2: 668.75 vs 668.75; International col1: 1043.25 vs 1043.25; International col2: 829.25 vs 829.25,True
+5,S01 penalty table matches S02 clause 5.1.1,"[110.0, 60.0, 410.0, 210.0]",True
