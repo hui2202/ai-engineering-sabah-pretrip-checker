@@ -2,7 +2,7 @@
 
 **Student:** Tan Qian Hui (A24AI0121) · **Course:** SAIA 3113 AI Engineering, Topic 7 Lab · **Date:** 29 December 2026
 **Repository:** https://github.com/hui2202/ai-engineering-sabah-pretrip-checker
-**Runner:** [`notebooks/week7_ai_enhancement.ipynb`](../notebooks/week7_ai_enhancement.ipynb) · [Colab view](https://colab.research.google.com/drive/1A4TJTvHZQHaPI7dnimsNkHKLPCirDPa1)
+**Runner:** [`notebooks/week7_ai_enhancement.ipynb`](../notebooks/week7_ai_enhancement.ipynb) · [Colab view](https://colab.research.google.com/drive/1A4TJTvHZQHaPI7dnimsNkHKLPCirDPa1?usp=sharing)
 **V2 service:** [`src/ai_service_v2.py`](../src/ai_service_v2.py) + [`src/retriever.py`](../src/retriever.py) · **Bundle:** [`config/integration_bundle_v2.json`](../config/integration_bundle_v2.json) · **V1 kept:** [`src/ai_service.py`](../src/ai_service.py), [`config/integration_bundle_v1.json`](../config/integration_bundle_v1.json)
 
 Enhancement area: **Knowledge and Context (retrieval / RAG)**. Pathway A (text question answering), Route A (hosted API), same model and controls as Topic 6.
